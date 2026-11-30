@@ -1,0 +1,11 @@
+# Prompt to recreate this website
+
+Build a professional, attractive, fully responsive single-file website (HTML, CSS, vanilla JS) for **M.S.R. English School, Kadur** (Vidyanidhi Educational Institution (R.), K M Road, Kadur, Chikamagaluru Dist. 577548; Pre-Nursery to Class X; founded 1992-93; phone 99453 14287).
+
+**Theme:** blue and white with an Indian pathshala feel: Kannada section labels, "ಶ್ರೀ ಸರಸ್ವತ್ಯೈ ನಮಃ" invocation bar, temple-border bands, faint rotating mandala behind the hero, hard offset card shadows. Fonts: Rozha One, Mukta, Noto Serif Kannada, Lora. No green mango-leaf (torana) strip.
+
+**Sections, in order:** sticky header and nav; quote marquee; hero (school name in English and Kannada, real group photo in a temple-arch frame, "Admissions Open 2027-28" button); facts strip (1992, PN-X, 19 teachers, 3 labs, 100% SSLC 2025-26); About (vision, mission, history); Campus Life photo mosaic with captions; General Information (co-educational, aims, motto "Live by faith, constantly at work, urged on by an ardent desire for progress"); Leadership messages; School Almanac (events by term); Academics (8 departments, Abacus and Vedic Maths, Nursery/LKG/UKG upgrade); Facilities (library, Science, Maths and Computer labs, playground and sports, transport) with a picture on each card; Faculty (19 teachers with qualifications and office staff); Board of Management (8 members); Parents' Handbook (school hours, office hours, Principal's office, 16 rules of discipline, 5 school activities); Admissions banner; Admission process (5 steps), eligibility table, 8 required documents; Online enquiry form (student and parent fields) that opens WhatsApp to 99453 14287 with the details; footer.
+
+**Images:** embed the supplied school photos as base64 and reference them via `data-img`. For library, labs, computer lab and bus, draw SVG illustrations of students in the uniform (checked shirt, red tie, khaki bottoms). Do not claim they are photographs.
+
+**Constraints:** no backend, no localStorage, no external assets except Google Fonts, responsive down to 360px, alt text on photos, respect prefers-reduced-motion. Source data: newsletter 2025-26, teacher list PDF, admissions and facilities PDF, handbook pages, school photographs.
